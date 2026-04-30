@@ -25,7 +25,7 @@ JOIN DESTINATION d on s.DES_ID = d.DES_ID
 WHERE s.SUP_STAR_RATING >= 4
 	AND d.DES_COUNTRY != 'United States'
 ORDER BY s.SUP_STAR_RATING DESC;
- 
+
 -- M1. Calculates the number of included unique suppliers
 -- Show initnerary ID, number of suppliers, and itinerary status.
 -- Only shows itineraries with more than 2 unique suppliers
