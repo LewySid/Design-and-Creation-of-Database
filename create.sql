@@ -159,7 +159,7 @@ INSERT INTO SUPPLIER (SUP_ID, SUP_NAME, SUP_TYPE, SUP_HAS_AIRSTRIP, SUP_STAR_RAT
 (1, 'Cancun Beachfront Resort', 'Hotel', FALSE, 5, 320.00, 1),
 (2, 'Paris Luxury Transfers', 'Transport', FALSE, 4, 95.00, 2),
 (3, 'Bali Treetop Lodge', 'Hotel', TRUE, 4, 210.00, 3),
-(4, 'London Boar Tour', 'Tour', TRUE, 3, 450.00, 4),
+(4, 'London Boat Tour', 'Tour', TRUE, 3, 450.00, 4),
 (5, 'Tokyo Grand Hotel', 'Hotel', FALSE, 5, 280.00, 5);
 
 -- ITINERARY_SUPPLIER (bridge table, 5 rows — each itinerary linked to one supplier)
