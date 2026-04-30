@@ -69,6 +69,6 @@ The script includes sample data covering:
 - 5 guests (mix of adults and children)
 - 5 itineraries with statuses: `Confirmed`, `Pending`, or `Draft`
 - 5 invoices with amounts ranging from $5,100 to $14,250
-- 5 destinations: Cancun, Paris, Bali, Cape Town, Tokyo
+- 5 destinations: Cancun, Paris, Bali, London, Tokyo
 - 5 suppliers: 3 hotels, 1 transport provider, 1 tour operator
 - 5 itinerary–supplier bookings (one per itinerary)
