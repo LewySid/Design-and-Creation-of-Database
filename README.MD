@@ -44,6 +44,18 @@ The database contains 9 tables:
 13. An Itinerary includes one or many Suppliers (via ITINERARY_SUPPLIER). 
 14. A Supplier is included in one or many Itineraries (via ITINERARY_SUPPLIER). 
 
+## Analytics
+
+The `analytics.sql` file contains business SQL queries grouped by difficulty.
+
+| ID | Difficulty | Description |
+|---|---|---|
+| E1 | Easy | All customers with their assigned consultant, ordered alphabetically by last name |
+| E2 | Easy | Suppliers with a star rating of 4 or higher located outside the United States |
+| M1 | Medium | Itineraries with more than 2 unique suppliers, showing supplier count and status |
+| M2 | Medium | Customers who have submitted at least one inquiry above the average inquiry budget |
+| H1 | Hard | Top 3 consultants by total invoice amount for confirmed itineraries only |
+
 ## Setup
 
 Run the script against a MySQL server:
